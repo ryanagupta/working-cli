@@ -1,0 +1,14 @@
+# Build output
+*.exe
+/working
+/mycli
+/dist/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Claude settings
+.claude/settings.local.json
